@@ -19,7 +19,7 @@
 ### 1. Клонировать репозиторий
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/n8n-nodes-postgres.git /opt/n8n-nodes-postgres
+git clone https://github.com/snoowbreeze/n8n-nodes-postgres.git /opt/n8n-nodes-postgres
 cd /opt/n8n-nodes-postgres
 ```
 
@@ -53,7 +53,7 @@ docker compose restart n8n
 ### Установка без Docker (systemd)
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/n8n-nodes-postgres.git /opt/n8n-nodes-postgres
+git clone https://github.com/snoowbreeze/n8n-nodes-postgres.git /opt/n8n-nodes-postgres
 cd /opt/n8n-nodes-postgres
 npm install && npm run build
 mkdir -p ~/.n8n/nodes/node_modules
