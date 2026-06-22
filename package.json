@@ -1,0 +1,33 @@
+{
+  "name": "n8n-nodes-postgres",
+  "version": "0.1.0",
+  "description": "Кастомные ноды n8n для PostgreSQL",
+  "license": "MIT",
+  "main": "index.js",
+  "scripts": {
+    "build": "tsc && gulp build",
+    "dev": "tsc --watch"
+  },
+  "files": [
+    "dist"
+  ],
+  "n8n": {
+    "n8nNodesApiVersion": 1,
+    "nodes": [
+      "dist/nodes/PostgresTable/PostgresTable.node.js"
+    ]
+  },
+  "dependencies": {
+    "pg": "^8.13.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "@types/pg": "^8.11.0",
+    "gulp": "^5.0.0",
+    "n8n-workflow": "^2.25.0",
+    "typescript": "^5.8.0"
+  },
+  "peerDependencies": {
+    "n8n-workflow": ">=2.0.0"
+  }
+}
